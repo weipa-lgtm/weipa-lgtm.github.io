@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  <style>
+    svg {color:#a24723}
+    @media(prefers-color-scheme:dark){svg{color:#ffad77}}
+  </style>
+  <g stroke="currentColor">
+    <g transform="translate(182 130) rotate(-23)" stroke-width=".85">
+      <circle r="103"/>
+      <g opacity=".53">
+        <ellipse rx="25" ry="103"/>
+        <ellipse rx="50" ry="103"/>
+        <ellipse rx="73" ry="103"/>
+        <ellipse rx="90" ry="103"/>
+        <ellipse rx="100" ry="103"/>
+        <path d="M-103 0H103M0-103V103M-100-25H100M-100 25H100M-90-50H90M-90 50H90M-73-73H73M-73 73H73M-50-90H50M-50 90H50"/>
+      </g>
+      <ellipse rx="176" ry="42" stroke-dasharray="3 4"/>
+    </g>
+    <path stroke-width="1.6" d="M33 197Q102 8 236 90T329 62M97 160Q150 27 253 186M97 160Q206 223 236 90"/>
+    <g fill="currentColor">
+      <circle cx="33" cy="197" r="4"/><circle cx="97" cy="160" r="5"/>
+      <circle cx="236" cy="90" r="6"/><circle cx="253" cy="186" r="4"/>
+      <circle cx="329" cy="62" r="3"/>
+    </g>
+    <circle cx="236" cy="90" r="11"/><circle cx="97" cy="160" r="10"/>
+  </g>
+</svg>

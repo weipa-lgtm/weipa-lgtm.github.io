@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wei Pang — Software Engineer at AWS</title>
+  <meta name="description" content="Wei Pang is a software engineer on the AWS Shield Network Security Director team. Read about his work at AWS, Amazon Alexa, and UC Berkeley.">
+  <meta property="og:title" content="Wei Pang — Software Engineer at AWS">
+  <meta property="og:description" content="My work in network security at AWS, model diagnostics at Alexa, and systems projects at UC Berkeley.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header id="top">
+      <img src="favicon.svg" width="44" height="44" alt="WP">
+      <nav aria-label="On this page">
+        <a href="#work">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </header>
+
+    <div class="intro">
+      <div>
+        <h1>Wei Pang</h1>
+        <p>I’m a software engineer building distributed systems on the AWS Shield Network Security Director team.</p>
+        <nav class="profiles" aria-label="Profiles">
+          <a href="https://github.com/weipa-lgtm">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/weipangwp/">LinkedIn <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+      <img src="network.svg" alt="" width="360" height="260">
+    </div>
+
+    <section id="work">
+      <h2>Experience</h2>
+      <div>
+        <article>
+          <h3><span class="mark aws" aria-hidden="true">aws</span>Amazon Web Services</h3>
+          <p class="meta">Software Development Engineer I <span>July 2024 – Present</span></p>
+          <p>I design, implement, and test software for large-scale distributed systems.
+            I also work on the CI/CD pipelines that take changes from code to deployment.</p>
+          <p>My team’s work on
+            <a href="https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_network_security_director.html">Network Security Director</a>
+            focused on helping security teams spot gaps in protection across AWS accounts.
+            During the public preview, the service analyzed how resources were connected
+            and flagged missing or misconfigured protections.</p>
+          <p>I also helped our sister team with
+            <a href="https://aws.amazon.com/network-security-manager/">AWS Network Security Manager</a>,
+            which lets teams define and enforce network security policies across an organization.</p>
+        </article>
+        <article>
+          <h3><span class="mark" aria-hidden="true">a</span>Amazon Alexa</h3>
+          <p class="meta">Software Development Engineer Intern <span>Summer 2023</span></p>
+          <p>On Alexa’s low-power wake word team, I worked on a debugging problem.
+            A model could lose accuracy when converted from TensorFlow to Alexa’s
+            inference format. The final accuracy score told engineers how much
+            had changed, but it couldn’t tell them where to look.</p>
+          <p>I added diagnostic outputs to TensorFlow, the model converter, and
+            Alexa’s inference runtime. Then I built a tool that let engineers
+            compare results across the whole computation graph and inspect
+            individual operations to narrow down the source of the discrepancy.</p>
+        </article>
+        <article>
+          <h3>Cruuz <span>Summer 2022</span></h3>
+          <p>As a software engineering intern, I integrated a Node.js booking API with Cruuz’s backend so Reserve with Google could check reservation status.</p>
+        </article>
+        <article>
+          <h3>SUPER <span>Spring 2022</span></h3>
+          <p>I prototyped web pages in Figma and helped build the frontend in Next.js during my internship.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical skills</h2>
+      <dl>
+        <dt>Engineering</dt>
+        <dd>Distributed systems, software design, implementation, testing, CI/CD pipelines, and agentic workflows</dd>
+        <dt>AWS</dt>
+        <dd>DynamoDB, S3, ECS, Lambda, CloudWatch, IAM</dd>
+        <dt>Languages</dt>
+        <dd>Python, Java, C, Go, Rust, JavaScript, Swift, SQL</dd>
+        <dt>Systems</dt>
+        <dd>Processes, multithreading, file systems, encrypted storage</dd>
+        <dt>Web &amp; APIs</dt>
+        <dd>Node.js, React, Next.js, Flask, MongoDB, HTML, CSS</dd>
+        <dt>Data &amp; ML</dt>
+        <dd>TensorFlow, scikit-learn, pandas, NumPy, Matplotlib, Seaborn</dd>
+        <dt>Tools</dt>
+        <dd>Git, JUnit, Vim, VS Code, IntelliJ IDEA, Figma</dd>
+      </dl>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div>
+        <h3><span class="mark cal" aria-hidden="true">B</span>UC Berkeley</h3>
+        <p class="meta">B.A. in Computer Science <span>May 2024</span></p>
+        <p>As an academic intern for CS 61B, I helped run weekly labs from
+          fall 2021 through spring 2022. I worked with students on Java,
+          data structures, sorting, and graph algorithms.</p>
+        <p>I also helped organize résumé reviews, interview workshops, and a
+          research panel through Berkeley’s IEEE student chapter.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Student projects</h2>
+      <div>
+        <h3>Pintos <span>Operating systems · 2023</span></h3>
+        <p>I extended this teaching operating system to run user programs,
+          support multiple processes and threads, and store files using a
+          design based on the Unix Fast File System.</p>
+        <h3>Encrypted file sharing <span>Computer security · 2022</span></h3>
+        <p>I built an end-to-end encrypted file store on top of an untrusted
+          key-value server. Users could detect tampering, share files, and
+          revoke access.</p>
+        <h3>Uni <span>Cal Hacks · 2021</span></h3>
+        <p>My teammates and I built an iOS app in Swift that shortened links
+          by stripping out tracking parameters before sharing.</p>
+        <h3>Gitlet <span>Data structures · 2021</span></h3>
+        <p>I implemented a subset of Git that could track files, create
+          commits, restore earlier versions, and merge branches.</p>
+      </div>
+    </section>
+
+    <footer>
+      <a href="https://www.linkedin.com/in/weipangwp/">Get in touch on LinkedIn ↗</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+</body>
+</html>

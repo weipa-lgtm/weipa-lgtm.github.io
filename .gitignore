@@ -8,3 +8,7 @@ build/
 .next/
 .vercel/
 *.log
+
+# Private resume source and local exports
+/resume.tex
+/resume.pdf
